@@ -2,6 +2,10 @@
 
 A restaurant website with table booking, built with React.
 
+**Live site:** https://jack-fox01.github.io/little-lemon/
+
+Every push to `main` runs the tests and republishes the site.
+
 ## Run it
 
 ```bash
